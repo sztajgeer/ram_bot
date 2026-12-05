@@ -492,7 +492,8 @@
     "https://www.vinted.pl/items/11089481726-4x2-ddr-4",
     "https://www.vinted.pl/items/11086554287-hyperx-ddr4-16gb-2800mhz-predator",
     "https://www.vinted.pl/items/11094722552-ddr-3-kingston-ram",
-    "https://www.vinted.pl/items/11091852275-ram-kit-2x8gb-ddr3-1600mhz"
+    "https://www.vinted.pl/items/11091852275-ram-kit-2x8gb-ddr3-1600mhz",
+    "https://www.vinted.pl/items/11098768277-ram-minne-hyper-2x4-gb"
   ],
   "RAM uszkodzona - OLX": [
     "https://www.olx.pl/d/oferta/pamiec-ram-hyperx-predator-ddr4-opis-CID99-ID1cpkrw.html",
@@ -602,7 +603,10 @@
     "https://www.olx.pl/d/oferta/pamiec-corsair-ddr4-8gb-CID99-ID1dzeB3.html",
     "https://www.olx.pl/d/oferta/pamieci-kingston-fury-hyperx-predator-renegade-ddr4-32-gb-CID99-ID1dzuSN.html",
     "https://www.olx.pl/d/oferta/ram-ddr4-8gb-stan-nieznany-CID99-ID1dA3ly.html",
-    "https://www.olx.pl/d/oferta/skhynix-16gb-ddr5-sodimm-5600-do-naprawy-CID99-ID1dAsDG.html"
+    "https://www.olx.pl/d/oferta/skhynix-16gb-ddr5-sodimm-5600-do-naprawy-CID99-ID1dAsDG.html",
+    "https://www.olx.pl/d/oferta/uszkodzona-pamiec-ram-ddr4-kingstone-2-x-4gb-CID99-ID1dAVjX.html",
+    "https://www.olx.pl/d/oferta/uszkodzony-ram-corsair-vengeance-rgb-pro-sl-2x8gb-3200mhz-na-czesci-radiatory-CID99-ID1dAEsJ.html",
+    "https://www.olx.pl/d/oferta/sprzedam-pamieci-ram-ddr4-4gb-i-8gb-nie-testowane-CID99-ID1dAAvz.html"
   ],
   "RAM zestawy (2+ moduły) - Allegro Lokalnie": [
     "https://allegrolokalnie.pl/oferta/pamiec-corsair-vengeance-lpx-16-gb-ddr4-2133mhz-cl13-cmk8gx4m2a2133c13r",
@@ -681,6 +685,8 @@
     "https://allegrolokalnie.pl/oferta/ddr4-crucial-ct8g4dfd8213-8gb-2133mhz-cl15",
     "https://allegrolokalnie.pl/oferta/pamiec-ram-ddr4-2x8gb-gskill-aegis-2400mhz-xmp2",
     "https://allegrolokalnie.pl/oferta/kingston-fury-impact-ddr4-3200mts-2-x-8gb-kf432s20ibk216",
-    "https://allegrolokalnie.pl/oferta/pamiec-ram-adata-ddr4-16gb-2x8gb-2400mhz-pc-dimm-upx"
+    "https://allegrolokalnie.pl/oferta/pamiec-ram-adata-ddr4-16gb-2x8gb-2400mhz-pc-dimm-upx",
+    "https://allegrolokalnie.pl/oferta/goodram-irdm-16gb-2x8gb-ddr4-2400mhz-cl15-test-memtest64-b73",
+    "https://allegrolokalnie.pl/oferta/goodram-irdm-16gb-2x8gb-ddr4-2400mhz-cl15-test-memtest64"
   ]
 }
