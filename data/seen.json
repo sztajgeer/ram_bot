@@ -1,5 +1,7 @@
 {
-  "RAM uszkodzona - Allegro": [],
+  "RAM uszkodzona - Allegro": [
+    "https://allegrolokalnie.pl/oferta/pamiec-ram-pny-xlr8-16gb-2x8gb3200mhz-argb"
+  ],
   "RAM uszkodzona - Allegro Lokalnie": [
     "https://allegrolokalnie.pl/oferta/16gb-ddr4-2666mhz-i-8gb-ddr4-2666mhz",
     "https://allegrolokalnie.pl/oferta/uszkodzone-pamieci-ram-ddr4",
@@ -42,7 +44,9 @@
     "https://allegrolokalnie.pl/oferta/pamiec-kingston-ddr5-8gb-5600mhz-bk6",
     "https://allegrolokalnie.pl/oferta/pamiec-ram-patriot-ddr4-4gb-3000mhz-cl16-gu3",
     "https://allegrolokalnie.pl/oferta/pamiec-ddr4-hyperx-fury-4-gb-3000-mhz-marka-nalezaca-do-kingston",
-    "https://allegrolokalnie.pl/oferta/adata-ax5u6000c3016gdtlabbk-ddr5-32gb-2x16gb-6000mhz-cl30-smak-bananowy"
+    "https://allegrolokalnie.pl/oferta/adata-ax5u6000c3016gdtlabbk-ddr5-32gb-2x16gb-6000mhz-cl30-smak-bananowy",
+    "https://allegrolokalnie.pl/oferta/pamiec-ram-pny-xlr8-16gb-2x8gb3200mhz-argb",
+    "https://allegrolokalnie.pl/oferta/ram-ddr4-16gb-2x8gb-adata-xpg-rgb"
   ],
   "RAM - Vinted": [
     "https://www.vinted.pl/items/10084897275-ram-ddr2",
@@ -503,7 +507,10 @@
     "https://www.vinted.pl/items/11137011808-pamiec-ram-corsair-vengeance-rgb-pro-16gb",
     "https://www.vinted.pl/items/11151388897-hyperx-ddr3-16-gb-ram",
     "https://www.vinted.pl/items/11148760264-vand-rami-ddr3-ddr4",
-    "https://www.vinted.pl/items/11147457642-ddr4-8gb-ram-maybe-not-working"
+    "https://www.vinted.pl/items/11147457642-ddr4-8gb-ram-maybe-not-working",
+    "https://www.vinted.pl/items/11169919985-ripjaws-ddr4-8g-ram",
+    "https://www.vinted.pl/items/11167720481-corsair-vengeance-rgb-pro-8gb-ddr4-3200mhz-cl16",
+    "https://www.vinted.pl/items/11167263346-trident-z-rgb-16gb-2x8gb-ddr4-3000mhz-cl16-niesprawdzoneuszkodzone"
   ],
   "RAM uszkodzona - OLX": [
     "https://www.olx.pl/d/oferta/pamiec-ram-hyperx-predator-ddr4-opis-CID99-ID1cpkrw.html",
@@ -706,6 +713,8 @@
     "https://allegrolokalnie.pl/oferta/ram-8-gb-2-x-4-gb-kingston-hyperx-fury-black-ddr4-2133-mhz-cl14",
     "https://allegrolokalnie.pl/oferta/pamiec-ram-kingston-hyperx-fury-ddr4-16gb-4x4gb-2666mhz-cl16",
     "https://allegrolokalnie.pl/oferta/goodram-ddr4-16gb-2x8gb-2400-cl15-czarne",
-    "https://allegrolokalnie.pl/oferta/crucial-ballistix-sport-lt-2x8-gb-2400-mhz-cl16"
+    "https://allegrolokalnie.pl/oferta/crucial-ballistix-sport-lt-2x8-gb-2400-mhz-cl16",
+    "https://allegrolokalnie.pl/oferta/pamiec-ram-pny-xlr8-16gb-2x8gb3200mhz-argb",
+    "https://allegrolokalnie.pl/oferta/pamiec-ram-kingston-ddr4-16gb-2x8gb-2666mhz-dual-channel-do-pc"
   ]
 }
