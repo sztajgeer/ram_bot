@@ -50,7 +50,6 @@
     "https://allegrolokalnie.pl/oferta/pamiec-ram-ddr4-16gb-i-8-gb"
   ],
   "RAM - Vinted": [
-    "https://www.vinted.pl/items/10084897275-ram-ddr2",
     "https://www.vinted.pl/items/10084655251-pamiec-ram-dysk-nvme-1tb",
     "https://www.vinted.pl/items/10084444483-sk-hynix-16gb-ddr4-trasig",
     "https://www.vinted.pl/items/10082924268-corsair-vengeance-lpx-4x8gb-ee1024-ee1035-ee1061-ee1094",
@@ -548,7 +547,9 @@
     "https://www.vinted.pl/items/11266084903-32-gb-ddr5-kingston",
     "https://www.vinted.pl/items/11263593813-kosci-ram",
     "https://www.vinted.pl/items/11203000623-16gb-ram-ddr3-patriot-viper",
-    "https://www.vinted.pl/items/11271819739-ram-hyper-x-fury"
+    "https://www.vinted.pl/items/11271819739-ram-hyper-x-fury",
+    "https://www.vinted.pl/items/11281543025-2x512mb-ddr1-corsair-xpert",
+    "https://www.vinted.pl/items/11279971303-8gb-ddr3-w-jednej-kosci"
   ],
   "RAM uszkodzona - OLX": [
     "https://www.olx.pl/d/oferta/pamiec-ram-hyperx-predator-ddr4-opis-CID99-ID1cpkrw.html",
@@ -778,6 +779,7 @@
     "https://allegrolokalnie.pl/oferta/pamiec-ram-ddr4-team-group-2x8gb-2666-cl19-ted48g2666c19bk",
     "https://allegrolokalnie.pl/oferta/kingston-fury-beast-16gb-2x8gb-ddr4-2666mhz-cl16-kf426c16bbk216",
     "https://allegrolokalnie.pl/oferta/ram-ddr4-16gb-2x8gb-adata-xpg-rgb",
-    "https://allegrolokalnie.pl/oferta/ram-ddr4-xpg-gammix-d10-16gb"
+    "https://allegrolokalnie.pl/oferta/ram-ddr4-xpg-gammix-d10-16gb",
+    "https://allegrolokalnie.pl/oferta/hyperx-predator-rgb-16gb-2x8gb-ddr4-4000mhz-cl19-vps"
   ]
 }
